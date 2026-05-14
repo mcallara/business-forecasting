@@ -35,3 +35,10 @@ Esta sesion esta orientada a personas interesadas en adquirir conocimientos fund
 
 Se recomienda experiencia basica en Python y conocimientos basicos de estadistica.
 
+# Other useful links
+
+- [Making and Evaluating Point Forecasts](https://arxiv.org/abs/0912.0902)
+- [My Learning Points from VN2: The First Inventory Competition](https://nicolas-vandeput.medium.com/my-learning-points-from-vn2-the-first-inventory-competition-a4bffcc92856)
+- [Simulation Paths | NeuralForecast](https://nixtlaverse.nixtla.io/neuralforecast/docs/tutorials/simulation.html)
+- [When quantiles do not suffice, use sample paths instead](https://minimizeregret.com/post/2022/07/25/use-sample-paths/)
+- [Sample Paths for Uncertainty Quantification in Time Series Forecasting](https://www.datasciencewithmarco.com/blog/sample-paths-for-uncertainty-quantification-in-time-series-forecasting)
