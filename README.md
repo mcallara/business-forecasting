@@ -1,6 +1,8 @@
 # Business Forecasting with Point and Probabilistic Forecasts
 Matias Callara
 
+<a href="https://colab.research.google.com/github/mcallara/business-forecasting/blob/main/Business_Forecasting.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
+
 ## Seminario Abierto
 
 **Departamento de Ingenieria**
@@ -32,8 +34,4 @@ En el control de inventarios, los pronosticos son un medio, no un fin. Su valor 
 Esta sesion esta orientada a personas interesadas en adquirir conocimientos fundamentales para construir, evaluar y mejorar sistemas de planning con tecnicas modernas de forecasting.
 
 Se recomienda experiencia basica en Python y conocimientos basicos de estadistica.
-
-## Contenido online
-
-- [Part I - Business Forecasting with Point and Probabilistic Forecasts](https://colab.research.google.com/drive/1ecc7JH6gixHyVP1ND1pC3jUHs-yMO5tF#scrollTo=Yw7NXfmEByas)
 
